@@ -35,3 +35,26 @@ Welcome to the learn-web-development wiki!
 ## level 10
 15. sql server
 16. connection strings
+
+## level 11
+17. sql
+
+## level 12
+18. ef
+19. linq
+
+## level 13
+20. api
+21. ajax
+
+## level 14
+22. css flexbox/grid
+23. jquery
+24. client-side validation
+
+## level 15
+25. user accounts
+26. 3rd party auth / oauth
+
+## level 16
+27. ssl
