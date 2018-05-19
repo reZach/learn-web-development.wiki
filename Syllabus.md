@@ -1,4 +1,9 @@
 The following requirements for the course are listed below. These requirements are tailored to the classroom setting, but feel free to follow them if you are following this course on your own.
 
 ### Modules
-A module acts as a stepping stone. The content in each module is meant to be understood before moving to the next module. Modules are not listed in
+* A module acts as a stepping stone. The content in each module is meant to be understood before moving to the next module. Each module assumes you understand the concepts of the modules before it. Follow the modules in order.
+
+* There will be proficiency quizzes at the end of each module.
+
+### Set
+* A set is a group of modules. Sets encapsulate modules into a testable chunk. There will be a test at the end of every set.
