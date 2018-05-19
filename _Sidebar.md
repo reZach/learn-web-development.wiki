@@ -1,4 +1,4 @@
-# Overview
-[[Syllabus]]
+# Welcome
+[[Introduction]]
 
 # Lessons
