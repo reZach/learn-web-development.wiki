@@ -1,19 +1,20 @@
+# Introduction
 You want to learn web development - you are in the right place.
 
 ### What is this?
-This is a guided walk-through of learning web development one step at a time. The content is meant to be either studied alone, or to be taught in a class setting.
+This is a course designed to teach you web development. The content is meant to be used in a classroom setting, but you may choose to study this content alone as a self-guided exercise if you so choose.
 
 ### What can I expect?
-We will be exploring web development in the C# / .NET web stack. We will cover abstract and concrete topics, ranging all the way from back-end to front-end development. We will cover concepts that are important in real-world applications. The order in which we learn these topics is meant to be as natural as possible.
+We will be learning real-world web development in the C# / .NET web stack. We will start at the very beginning assuming you have no web development experience. The content will be presented in an easy to learn, natural way.
 
 ### What makes me qualified?
-I too was once someone who didn't know anything about web development. I struggled when I was starting out at the very beginning, but now I have been doing web development for around 5 years. I am studying for a MSCA in web development, and writing this course will help me refine what I know myself.
+I have been doing web development for around 5 years and am currently studying for a MSCA in web development. I was once someone who didn't know web development, and have largely been self-taught. I understand web development can be confusing at first, but after years working professionally, I would like to teach web development to others in the way I wish I could have learned it myself.
 
 ### Why?
-Inspired from someone I work with, I wanted to offer resources to my alma mater (who doesn't offer a web development course), and others who come to this repo, to teach a course on web development.
+Inspired from someone I work with, I wanted to offer a course to my alma mater, and others visiting this repo, a beginner's guide/classroom course on learning web development.
 
 ### What do I need to know beforehand?
 You need to know CS 101, I won't be explaining `if` statements or `for` loops or variables. Having some experience with Javascript and C# wouldn't hurt either but it is assumed you don't have much experience with it.
 
-### Where can I start this learning?
+### Where can I start?
 Go the [[Syllabus]]
