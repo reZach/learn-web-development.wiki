@@ -16,4 +16,4 @@ Inspired from someone I work with, I wanted to offer resources to my alma mater 
 You need to know CS 101, I won't be explaining `if` statements or `for` loops or variables. Having some experience with Javascript and C# wouldn't hurt either but it is assumed you don't have much experience with it.
 
 ### Where can I start this learning?
-[Head on over here](https://www.google.com)
+[Head on over here](https://github.com/reZach/learn-web-development/wiki/Syllabus)
