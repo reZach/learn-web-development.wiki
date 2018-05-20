@@ -16,5 +16,18 @@ To understand what we mean when we say cascading style sheets, we first need to 
 ### Loading CSS in HTML
 We can load CSS in one of three ways in HTML, in a `<style>` tag, internal or with inline styles. Let's grab our original example of the HTML page and include some internal css as this is the most basic way to include CSS in our HTML
 
-```
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>My webpage</title>
+    <style>
 
+    </style>
+  </head>
+  <body>
+    <p>Hello world</p>
+  </body>
+</html>
+```
