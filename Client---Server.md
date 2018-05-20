@@ -13,9 +13,13 @@ When the server gets a request from the client, the server responds appropriatel
 **But how do the client and server communicate this information?**
 
 ### TCP/IP
-When a client requests information from a server over TCP/IP, a handshake is had.
+When a client requests information from a server over TCP/IP, a handshake is had between the client and server.
 ![tcp handshake](https://farm1.staticflickr.com/965/41501371594_16539d6ecf.jpg)
 
-Like at the beginning of a good job interview, a *firm* handshake is necessary between the computers. 
+Like at the beginning of a good job interview, a *firm* handshake is necessary between the computers in order to establish confidence and trust.
 
-Jokes aside, a handshake is performed between the server to establish reliable communication between the client and server. The reason why we establish reliable communication between the client and server has to do how **packets** across the network are sent. Without diving too deep into this, 
+Jokes aside, a handshake is performed between the server to establish reliable communication between the client and server. The reason why we establish reliable communication between the client and server has to do how **packets** are sent across the network and the behaviors of networks themselves. If we didn't establish reliable communication between the client and the server, some of the information we requested from a server, or sent from the client, might not get to the actor waiting for the data. Imagine searching on google for "cheese curds" and only getting parts of your google search. TCP is what ensures we get all the data we request.
+
+![missing search](https://farm1.staticflickr.com/951/28350160858_cbb867724c.jpg)
+
+*How would I know what a cheese curd looks like now??!*
