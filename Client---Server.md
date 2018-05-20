@@ -1,0 +1,1 @@
+In the context of the web, we have computers that are asking other computers for resources. These computers make requests over TCP/IP.
