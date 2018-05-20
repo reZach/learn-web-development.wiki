@@ -23,9 +23,15 @@ A **protocol** is a concrete set of rules of interaction. One of the protocols t
 
 > I am purposely glossing over the internals of TCP/IP. It isn't as important right now to understand how this works right now - we'll get to that later.
 
-### The www (world wide web)
-The world wide web, or web for short, is a subset of the internet where computers communicate with one another over TCP/IP.
+### What do computers say to each other over TCP/IP?
+On the web, computers ask for resources through a URL over TCP/IP. This is the *true* definition of the web. URL stands for **uniform resource locator**, and it serves as a unique address by which a resource lives. No two resources can live on the same URL. 
 
-The communication that computers have over TCP/IP is an exchange of data. One computer will ask for data, and the other computer will give it to them. Generally, the information shared between computers on the web are webpages. To better understand this relationship and transfer of information, you'll need to head over to the next module.
+The web is where you ask for resources on a URL (ie. www.facebook.com), and these resources (the webpage) are delivered over TCP/IP over the internet. The applications that make this all happen are web browsers, of which there are a few dominant players; Chrome, Safari, Firefox and Edge. 
+
+**I hope you now know the difference between the internet and the web.**
+
+*But wait, we still are not done, we have only begun!*
+
+Let's better understand what happens when your web browser requests resources through a URL.
 
 [[Client - Server]]
