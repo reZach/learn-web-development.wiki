@@ -3,9 +3,12 @@ The following requirements for the course are listed below. These requirements a
 ### Modules
 * A module acts as a stepping stone. The content in each module is meant to be understood before moving to the next module. Each module assumes you understand the concepts of the modules before it. Follow the modules in order.
 
-* There will be proficiency quizzes at the end of each module.
+* There will be a quiz at the end of each module.
 
 ### Set
 * A set is a group of modules. Sets encapsulate modules into a testable chunk.
 
-* There will be a test at the end of every set.
+* There will be a test at the end of each set.
+
+### Timeline
+* Each module is designed to take an hour.
