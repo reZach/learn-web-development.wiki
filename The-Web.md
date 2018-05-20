@@ -28,6 +28,6 @@ The world wide web, or web for short, is a subset of the internet where computer
 
 > It is common "network speak" to use the phrase "over" when discussing a protocol. ie. this information was passed **over** TCP/IP.
 
-Generally, the information shared between computers on the web are webpages. To better understand this transfer of data, you'll need to head over to the next module.
+Generally, the information shared between computers on the web are webpages. To better understand this relationship and transfer of information, you'll need to head over to the next module.
 
 [[Client - Server]]
