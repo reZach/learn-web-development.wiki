@@ -29,4 +29,12 @@ When viewed, this is the above code in a web browser:
 
 > It looks great, doesn't it?
 
-In short, servers send us HTML which tell the browsers (our client machines) how to render a given webpage.
+### Tags
+The tags themselves in HTML can either be closed or self-closing. You will notice the `<p>` tag, it has a matching `</p>` tag. Most of the tags in HTML are closed tags, you must include a beginning and an end - anything in between will exist in that tag. Self-closing tags look like the `<meta />` tag above. 
+
+There is no hard and fast rule which tags are closed or self-closing - you will easily pick up and remember them as you familiarize yourself with HTML.
+
+### The down-low
+In short, servers send us HTML which tell the browsers (our client machines) how to render a given webpage. The content of the HTML is what the user sees. We could obviously improve our design a bit; let's look next at css.
+
+[[CSS]]
