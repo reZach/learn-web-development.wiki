@@ -9,6 +9,3 @@ The following requirements for the course are listed below. These requirements a
 * A section is a group of modules. Sections encapsulate modules into a testable chunk.
 
 * There will be a test at the end of each section.
-
-### Timeline
-* Each module is designed to take an hour.
