@@ -3,7 +3,7 @@ HTML is the guts of the information that is sent from server to client. But, wha
 ### HTML is the structure
 HTML (hypertext markup language) is the necessary *markup* to tell your browser how to render the page. In fact, each browser can render the markup in its own way. Most browsers render the content in the same way, with the seldom times Internet Explorer doesn't. 
 
-> Internet Explorer works, but you'll hear many gripes from others as you develop and test your webpage on Internet Explorer, *especially* when you are writing specific css.
+> Internet Explorer works, but you'll hear many gripes from others as you develop and test your webpage on Internet Explorer, *especially* when you are writing specific CSS.
 
 **What do you mean by "markup"?**
 
@@ -35,6 +35,6 @@ The tags themselves in HTML can either be closed or self-closing. You will notic
 There is no hard and fast rule which tags are closed or self-closing - you will easily pick up and remember them as you familiarize yourself with HTML.
 
 ### The down-low
-In short, when a client asks a server for a web page, the server sends us HTML which tell the browsers (our client machines) how to render a given webpage. The content of the HTML is what the user sees. We could obviously improve our design a bit; let's look next at css and how we can make that happen.
+In short, when a client asks a server for a web page, the server sends us HTML which tell the browsers (our client machines) how to render a given webpage. The content of the HTML is what the user sees. We could obviously improve our design a bit; let's look next at CSS and how we can make that happen.
 
 [[CSS]]
