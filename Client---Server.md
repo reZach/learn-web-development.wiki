@@ -14,6 +14,7 @@ When the server gets a request from the client, the server responds appropriatel
 
 ### TCP/IP
 When a client requests information from a server over TCP/IP, a handshake is had between the client and server.
+
 ![tcp handshake](https://farm1.staticflickr.com/965/41501371594_16539d6ecf.jpg)
 
 Like at the beginning of a good job interview, a *firm* handshake is necessary between the computers in order to establish confidence and trust.
@@ -27,8 +28,10 @@ Jokes aside, a handshake is performed between the server to establish reliable c
 > The details of the TCP handshake are more applicable to learn in a computer networking course. For a beginning web developer, it is important to understand that there is this "handshake" between a client and server rather than knowing the internals of how it works.
 
 ### What about the IP?
-If TCP is a protocol, you guessed it - IP is a protocol too. IP stands for **internet protocol** and to spare details more suited for a networking course, contains information about the IP (networking address). The IP is a public address of a computer on a network. 
+If we just used TCP, we could create reliable connections between a client and server, but how would we know which client and server to make the connection between? This is where **IP** (internet protocol) comes into play. Using the IP protocol (not to be confused with an IP address, which is different) allows us to send a location where we want to establish a reliable connection to.
+
+![ip addresses](https://farm1.staticflickr.com/967/27352615077_18d644e9e3.jpg)
+
+The IP protocol holds the location of the computer, like a street address of a house. This "location" of the computer on a network is the computer's IP address.
 
 > We will discuss more about IP addresses when we talk about DNS later on.
-
-Using TCP/IP allows you to send requests for data, or data back to a client, that is reliable.
