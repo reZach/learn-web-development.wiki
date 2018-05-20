@@ -35,6 +35,6 @@ The tags themselves in HTML can either be closed or self-closing. You will notic
 There is no hard and fast rule which tags are closed or self-closing - you will easily pick up and remember them as you familiarize yourself with HTML.
 
 ### The down-low
-In short, servers send us HTML which tell the browsers (our client machines) how to render a given webpage. The content of the HTML is what the user sees. We could obviously improve our design a bit; let's look next at css.
+In short, when a client asks a server for a web page, the server sends us HTML which tell the browsers (our client machines) how to render a given webpage. The content of the HTML is what the user sees. We could obviously improve our design a bit; let's look next at css and how we can make that happen.
 
 [[CSS]]
