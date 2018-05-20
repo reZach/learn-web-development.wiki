@@ -8,7 +8,7 @@ The client is the computer who is asking for data. The real-world example of thi
 ### The server
 When the server gets a request from the client, the server responds appropriately and returns what the client was asking for.
 
-> This fundamental piece of information is a *huge* vulnerability when it comes to security on the web. We'll talk about this much later.
+> This fundamental behavior of the server may act as a *huge* vulnerability if the server does not have security measures in place. We'll talk about this in detail much later.
 
 **But how do the client and server communicate this information?**
 
@@ -32,9 +32,9 @@ If we just used TCP, we could create reliable connections between a client and s
 
 ![ip addresses](https://farm1.staticflickr.com/967/27352615077_18d644e9e3.jpg)
 
-The IP protocol holds the location of the computer, like a street address of a house. This "location" of the computer on a network is the computer's IP address.
+The IP protocol holds the IP address of a computer on a network. An IP address identifies a computer on a network, similarly how a street address identifies the location of a house. The client sends a message to the IP address of the server, and the server responds back with a message that is sent to the IP of the client. The numbers in blue above are sample IP addresses of a client and of a server.
 
-> We will discuss more about IP addresses when we talk about DNS later on.
+> This is overly simplified, but we will discuss further when we talk about DNS later on.
 
 Now that we know more about how servers and clients communicate to each other, let's dig into what they primarily send when a client requests a webpage.
 
