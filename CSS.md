@@ -1,1 +1,1 @@
-a
+If HTML is the guts of the webpage, the CSS is the flair. The CSS is what
