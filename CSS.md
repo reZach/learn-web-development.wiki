@@ -71,6 +71,11 @@ CSS cascades, that is, the most-recently parsed property applied to a selector w
 
 > There *is* a way to get around this, but it is a code smell and is considered bad practice. I'm not going to even mention how to do it.
 
+### Selectors
+I've mentioned this a few times, but let me formally define a selector now. A selector is an identifier that ties to an element or any number of elements within the HTML. The `p` selector I've used up above will target all `<p>` tags. Likewise a `body` selector will target the `<body>` tag. Using selectors, we can organize the CSS we write. 
+
+> We will explore more selectors as we progress through the modules.
+
 ### What about inline styles?
 Considered a bad practice, there *are* unique cases why you'd want to include CSS inline. Inline CSS differs from CSS included in a `<style>` tag because inline CSS only applies to the given element (and *not* over all elements that match the selector on a given page). Here's how inline CSS looks.
 
@@ -88,9 +93,16 @@ Considered a bad practice, there *are* unique cases why you'd want to include CS
 </html>
 ```
 
-The page still looks the same if we use inline or include CSS with a `<style>` tag.
+Our page still looks the same if we use inline or include CSS with a `<style>` tag.
 
 > You also notice the `<!-- comment -->` that is in the `<head>` tag. This is a HTML comment. HTML comments won't be rendered in the webpage.
 
 ### Growing in style
 Obviously, the webpages we visit are not as hideous as the one I designed. You can imagine however, that the webpages that look good must have *a lot* of CSS - and you are right. These websites use CSS frameworks that simplify the time it takes to create a consistent (and good) design. We'll touch on these later, but for now it's important to know they are out there. We will touch on how we would include CSS from a CSS framework later on.
+
+### On we go
+CSS and HTML can give us a webpage with flair, but the webpages we visit are interactive. We see modals, tooltip textboxes, videos that play when we click on them - what gives this to us? Javascript. 
+
+Javascript is a beast unto itself, so we'll tread lightly into this ecosystem next.
+
+[[Javascript]]
