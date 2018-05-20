@@ -1,4 +1,9 @@
-### Modules
-1. [[The Web]]
-2. [[Client - Server]]
-3. [[HTML]]
+## Module 1
+- [[The Web]]
+
+## Module 2
+- [[Client - Server]]
+- [[HTML]]
+
+## Module 3
+- [[CSS]]
