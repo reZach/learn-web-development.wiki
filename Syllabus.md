@@ -9,3 +9,7 @@ The following requirements for the course are listed below. These requirements a
 * A section is a group of modules. Sections encapsulate modules into a testable chunk.
 
 * There will be a test at the end of each section.
+
+
+# Begin the course
+Start the course by navigating to section 1, [[The Foundation]]
