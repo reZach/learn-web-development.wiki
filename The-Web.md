@@ -21,11 +21,13 @@ Computers can talk to each other many different ways, just like people can talk 
 
 A **protocol** is a concrete set of rules of interaction. One of the protocols that computers have to talk to each other is called TCP/IP. There are many other protocols computers have, but we will be focusing on TCP/IP first. TCP/IP is a protocol that computers can use to talk to each other over the web.
 
-> I am purposely glossing over the internals of TCP/IP. It isn't as important right now to understand how this works right now - we'll get to that later
+> I am purposely glossing over the internals of TCP/IP. It isn't as important right now to understand how this works right now - we'll get to that later.
 
 ### The www (world wide web)
-The world wide web, or web for short, are computers talking to each other over the internet, using TCP/IP, and asking for certain things (resources).
+The world wide web, or web for short, is a subset of the internet where computers can access and share information between each other over TCP/IP.
 
-**What things are these computers asking for specifically?**
+> It is common "network speak" to use the phrase "over" when discussing a protocol. ie. this information was passed **over** TCP/IP.
 
-Head on over to the next module to continue -> [[]]
+Generally, the information shared between computers on the web are webpages. To better understand this transfer of data, you'll need to head over to the next module.
+
+[[Client - Server]]
