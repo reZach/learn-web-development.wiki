@@ -26,8 +26,6 @@ A **protocol** is a concrete set of rules of interaction. One of the protocols t
 ### The www (world wide web)
 The world wide web, or web for short, is a subset of the internet where computers communicate with one another over TCP/IP.
 
-> It is common "network speak" to use the phrase "over" when discussing a protocol. ie. this information was passed **over** TCP/IP.
-
 The communication that computers have over TCP/IP is an exchange of data. One computer will ask for data, and the other computer will give it to them. Generally, the information shared between computers on the web are webpages. To better understand this relationship and transfer of information, you'll need to head over to the next module.
 
 [[Client - Server]]
