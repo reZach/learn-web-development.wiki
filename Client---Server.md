@@ -35,3 +35,7 @@ If we just used TCP, we could create reliable connections between a client and s
 The IP protocol holds the location of the computer, like a street address of a house. This "location" of the computer on a network is the computer's IP address.
 
 > We will discuss more about IP addresses when we talk about DNS later on.
+
+Now that we know more about how servers and clients communicate to each other, let's dig into what they primarily send when a client requests a webpage.
+
+[[HTML]]
