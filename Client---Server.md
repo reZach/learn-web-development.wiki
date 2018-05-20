@@ -15,3 +15,7 @@ When the server gets a request from the client, the server responds appropriatel
 ### TCP/IP
 When a client requests information from a server over TCP/IP, a handshake is had.
 ![tcp handshake](https://farm1.staticflickr.com/965/41501371594_16539d6ecf.jpg)
+
+Like at the beginning of a good job interview, a *firm* handshake is necessary between the computers. 
+
+Jokes aside, a handshake is performed between the server to establish reliable communication between the client and server. The reason why we establish reliable communication between the client and server has to do how **packets** across the network are sent. Without diving too deep into this, 
