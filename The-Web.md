@@ -1,5 +1,3 @@
-# The Web
-
 To first understand the web, we need to first understand the what the internet is. To clear out the common misperception I feel many people have, the internet is *not* the websites you visit. 
 
 **What do you mean?**
