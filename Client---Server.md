@@ -23,3 +23,12 @@ Jokes aside, a handshake is performed between the server to establish reliable c
 ![missing search](https://farm1.staticflickr.com/951/28350160858_cbb867724c.jpg)
 
 *How would I know what a cheese curd looks like now??!*
+
+> The details of the TCP handshake are more applicable to learn in a computer networking course. For a beginning web developer, it is important to understand that there is this "handshake" between a client and server rather than knowing the internals of how it works.
+
+### What about the IP?
+If TCP is a protocol, you guessed it - IP is a protocol too. IP stands for **internet protocol** and to spare details more suited for a networking course, contains information about the IP (networking address). The IP is a public address of a computer on a network. 
+
+> We will discuss more about IP addresses when we talk about DNS later on.
+
+Using TCP/IP allows you to send requests for data, or data back to a client, that is reliable.
