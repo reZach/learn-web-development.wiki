@@ -5,10 +5,10 @@ The following requirements for the course are listed below. These requirements a
 
 * There will be a quiz at the end of each module.
 
-### Set
-* A set is a group of modules. Sets encapsulate modules into a testable chunk.
+### Section
+* A section is a group of modules. Sections encapsulate modules into a testable chunk.
 
-* There will be a test at the end of each set.
+* There will be a test at the end of each section.
 
 ### Timeline
 * Each module is designed to take an hour.
