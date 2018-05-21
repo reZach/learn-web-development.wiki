@@ -32,3 +32,5 @@ The following are examples of what this code looks like when you view the webpag
 ![javascript prompt](https://farm1.staticflickr.com/946/42199510752_5a879cd60f_b.jpg)
 
 ![javascript alert](https://farm1.staticflickr.com/977/28373098908_b93c5fa29b_b.jpg)
+
+As you can see in the above example, we are able to interact with the user with Javascript we executed on the page.
