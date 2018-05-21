@@ -8,3 +8,27 @@ And let's not forget the famous:
 
 ### Where do we begin?
 Frankly, it's a little challenging picking a starting point when the scope of Javascript is so pervasive right now, and still growing. Let's start with a simple example of executing Javascript on our webpage. To include Javascript on a webpage, stick it within `<script>` tags.
+
+*We are going to use two of the easiest ways to interact with Javascript on a webpage. However, these are almost never seen in a production environment.*
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>My webpage</title>
+  </head>
+  <body>
+    <script>
+      var value = prompt("What is your name?");
+      alert("You entered: " + value);
+    </script>
+  </body>
+</html>
+```
+
+The following are examples of what this code looks like when you view the webpage.
+
+![javascript prompt](https://farm1.staticflickr.com/946/42199510752_5a879cd60f_b.jpg)
+
+![javascript alert](https://farm1.staticflickr.com/977/28373098908_b93c5fa29b_b.jpg)
