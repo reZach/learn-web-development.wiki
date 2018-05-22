@@ -5,7 +5,7 @@
 
 2. Computers talk to each other using the **TCP/IP** protocol on the web.
 
-`Computers can talk to each other with different protocols, but computers use the TCP/IP protocol to talk with each other on the web`
+`Computers can talk to each other with different protocols, but computers use the TCP/IP protocol to talk with each other on the web.`
 
 3. The **internet** is the global system of interconnected computer networks.
 4. A URL stands for a **uniform resource locator**.
@@ -14,7 +14,7 @@
 
 5. Name three web browsers.
 
-`Some web browsers you could have answered with are Chrome, Firefox, Safari or Edge/Internet Explorer`
+`Some web browsers you could have answered with are Chrome, Firefox, Safari or Edge/Internet Explorer.`
 
 6. Computers that are on the same network may be connected through a **physical** or **wireless** connection.
 
