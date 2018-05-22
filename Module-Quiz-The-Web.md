@@ -1,4 +1,4 @@
-### Short answer
+### Fill in the blank
 1. A computer network needs to have a minimum of ___ computers.
 2. Computers talk to each other using the ___ protocol on the web.
 3. The ___ is the global system of interconnected computer networks.
