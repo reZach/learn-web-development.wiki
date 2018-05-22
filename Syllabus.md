@@ -5,6 +5,7 @@ The following requirements for the course are listed below. These requirements a
 
 * There will be a quiz at the end of each module.
 
+* Each module will have links to "dig deeper" into the content that was presented in the module. These links will explore the topics more in-depth and provide real-world skills and examples. Understanding the content in the "dig deeper" sections is *not* required to pass the module, but is necessary to sharpen your professional web development skills.
 
 ### Section
 * A section is a group of modules. Sections encapsulate modules into a testable chunk.
