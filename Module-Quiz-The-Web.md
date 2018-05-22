@@ -6,3 +6,5 @@
 5. Name three web browsers.
 6. Computers that are on the same network may be connected through a ___ or ___.
 7. A ___ is a concrete set of rules of interaction.
+
+[View answers](Module-Quiz-The-Web-Answers)
