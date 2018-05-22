@@ -9,5 +9,9 @@
 - [[CSS]]
 - [[Javascript]]
 
+### Module 4
+- [[Code editor / IDE]]
+- [[Source control]]
+
 ### Test
 - [[The Foundation Test]]
