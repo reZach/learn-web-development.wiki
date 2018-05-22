@@ -1,4 +1,3 @@
-# Introduction
 You want to learn web development - you are in the right place.
 
 ### What is this?
