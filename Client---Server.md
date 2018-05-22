@@ -21,6 +21,8 @@ Like at the beginning of a good job interview, a *firm* handshake is necessary b
 
 Jokes aside, a handshake is performed between the server to establish reliable communication between the client and server. The reason why we establish reliable communication between the client and server has to do how **packets** are sent across the network and the behaviors of networks themselves. If we didn't establish reliable communication between the client and the server, some of the information we requested from a server, or sent from the client, might not get to the actor waiting for the data. Imagine searching on google for "cheese curds" and only getting parts of your google search. TCP is what ensures we get all the data we request.
 
+> Data requested between a client and server get sent to each other through many packets. A packet is a small payload of the entire set of data that is being communicated between a client and server.
+
 ![missing search](https://farm1.staticflickr.com/951/28350160858_cbb867724c.jpg)
 
 *How would I know what a cheese curd looks like now??!*
