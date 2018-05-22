@@ -42,7 +42,7 @@ You can create variables. You can write functions. You can create objects. You c
 
 What makes Javascript so powerful on the web is it's ability to interact with the **document**. The document is an interface to the HTML document that's being displayed. The document exposes many properties and events you can manipulate with Javascript. You can attach event listeners to pull the location of the mouse, view the page's cookies as well as dynamically add or remove certain elements from the document.
 
-Take for example this HTML page:
+Take for example this HTML page. We are using the `getElementById()` method on the `document` object in order to select the `<div>` tag by it's `id` attribute and change the inner HTML of that tag to "Better text." 
 
 ```html
 <!DOCTYPE html>
@@ -59,3 +59,11 @@ Take for example this HTML page:
   </body>
 </html>
 ```
+
+The above webpage looks like this after it is viewed:
+
+![change inner html](https://farm1.staticflickr.com/961/28395050418_cb6a593cf9.jpg)
+
+As you can see from the above example, using Javascript can alter our page in dynamic ways. But **we haven't even touched the surface of what Javascript can do**.
+
+> We will continue to explore how you can use Javascript in a webpage.
