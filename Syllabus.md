@@ -5,6 +5,7 @@ The following requirements for the course are listed below. These requirements a
 
 * There will be a quiz at the end of each module.
 
+
 ### Section
 * A section is a group of modules. Sections encapsulate modules into a testable chunk.
 
