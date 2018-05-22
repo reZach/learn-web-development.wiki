@@ -1,3 +1,5 @@
+Dig into the content deeper!
+
 ## Section 1 (The Foundation)
 - [The Web](Dig-Deeper-The-Web)
 - [Client-Server](Dig-Deeper-Client-Server)
